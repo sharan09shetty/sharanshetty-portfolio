@@ -77,24 +77,6 @@ export default function Projects() {
             </a>
           </div>
         </article>
-
-        {/* Empty slots — invite future additions */}
-        <div className="grid gap-6 sm:grid-cols-2">
-          {[1, 2].map((n) => (
-            <div
-              key={n}
-              className="flex min-h-[140px] flex-col items-start justify-center rounded-xl border border-dashed border-panel-border p-6 text-muted-dim"
-            >
-              <p className="font-mono text-sm">
-                <span className="text-amber-dim">$</span> add-project --slot{" "}
-                {n}
-              </p>
-              <p className="mt-2 text-sm">
-                Reserved for the next thing you build.
-              </p>
-            </div>
-          ))}
-        </div>
       </div>
     </section>
   );
