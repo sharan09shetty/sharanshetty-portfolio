@@ -2,6 +2,7 @@ import ResumeButton from "./ResumeButton";
 
 const LINKS = [
   { href: "#about", label: "whoami" },
+  { href: "#timeline", label: "timeline" },
   { href: "#projects", label: "projects" },
   { href: "#stack", label: "stack" },
   { href: "#contact", label: "contact" },

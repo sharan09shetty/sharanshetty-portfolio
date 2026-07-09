@@ -3,9 +3,9 @@ import SectionHeading from "./SectionHeading";
 const INFO = [
   { label: "role", value: "Software Engineer" },
   { label: "company", value: "Outcomes" },
-  { label: "experience", value: "2 years" },
-  { label: "focus", value: "Backend & cloud systems" },
-  { label: "based in", value: "Bengaluru, India" },
+  { label: "based in", value: "Bengaluru" },
+  { label: "roots", value: "Kaup, Udupi" },
+  { label: "interests", value: "Travel · Cooking · Vibe coding" },
 ];
 
 export default function About() {
@@ -16,11 +16,11 @@ export default function About() {
       <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr]">
         <div className="space-y-4 text-[15px] leading-relaxed text-muted">
           <p>
-            I&apos;m a software engineer with two years of experience building
-            backend systems — the kind of work that lives in queues, schedulers,
-            and API contracts rather than pixels. At Outcomes, that means
-            designing services that stay correct under load and are easy for
-            the next engineer to reason about.
+            I&apos;m a software engineer building backend systems — the kind
+            of work that lives in queues, schedulers, and API contracts
+            rather than pixels. At Outcomes, that means designing services
+            that stay correct under load and are easy for the next engineer
+            to reason about.
           </p>
           <p>
             Outside of work, I build{" "}
@@ -32,10 +32,12 @@ export default function About() {
             into real product flows rather than demos.
           </p>
           <p>
-            I&apos;m generally curious about how systems work under the
-            hood — from how AI APIs manage context and memory, to how a
-            Kubernetes cluster schedules a pod. That curiosity is usually
-            what starts the next project.
+            I&apos;m originally from{" "}
+            <span className="text-ink font-medium">Kaup</span>, a quiet
+            temple town on the Udupi coast, and now live in Bengaluru. When
+            I&apos;m not building things, I&apos;m usually planning the next
+            trip, experimenting in the kitchen, or vibe-coding some random
+            side project just to see where it goes.
           </p>
         </div>
 

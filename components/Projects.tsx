@@ -10,7 +10,6 @@ const HIGHLIGHTS = [
 const TAGS = [
   "Java 21",
   "Spring Boot",
-  "React",
   "PostgreSQL",
   "AWS SQS/SNS",
   "JWT",

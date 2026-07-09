@@ -66,19 +66,30 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="mt-6 flex gap-4 font-mono text-sm">
-          {/* TODO: replace with real profile links */}
+        <div className="mt-6 flex flex-wrap gap-4 font-mono text-sm">
           <a
-            href="#"
+            href="https://github.com/sharan09shetty"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-ink underline decoration-muted-dim decoration-dashed underline-offset-4 transition-colors hover:text-amber hover:decoration-amber"
           >
             github ↗
           </a>
           <a
-            href="#"
+            href="https://www.linkedin.com/in/sharan-m-shetty-160a92213"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-ink underline decoration-muted-dim decoration-dashed underline-offset-4 transition-colors hover:text-amber hover:decoration-amber"
           >
             linkedin ↗
+          </a>
+          <a
+            href="https://www.instagram.com/sharannshettyy"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-ink underline decoration-muted-dim decoration-dashed underline-offset-4 transition-colors hover:text-amber hover:decoration-amber"
+          >
+            instagram ↗
           </a>
         </div>
       </div>

@@ -6,10 +6,6 @@ const GROUPS = [
     items: ["Java", "Spring Boot", "REST APIs"],
   },
   {
-    label: "frontend",
-    items: ["React", "TypeScript"],
-  },
-  {
     label: "cloud & infra",
     items: ["AWS", "Kubernetes", "Docker"],
   },
