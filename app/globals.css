@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0d10;
+  --panel: #10151a;
+  --panel-border: #212a31;
+  --ink: #e7e4db;
+  --muted: #66707c;
+  --muted-dim: #414b54;
+  --amber: #e8a33d;
+  --amber-dim: #8a6323;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-border: var(--panel-border);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-muted-dim: var(--muted-dim);
+  --color-amber: var(--amber);
+  --color-amber-dim: var(--amber-dim);
+  --font-mono: var(--font-jetbrains-mono);
+  --font-sans: var(--font-plex-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+::selection {
+  background: rgba(232, 163, 61, 0.28);
+  color: var(--ink);
+}
+
+/* ambient glow + scanlines, shared across the site */
+.crt-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.crt-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      ellipse 900px 500px at 15% 0%,
+      rgba(232, 163, 61, 0.1),
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse 700px 600px at 90% 100%,
+      rgba(232, 163, 61, 0.05),
+      transparent 65%
+    );
+}
+
+.crt-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.015) 0px,
+    rgba(255, 255, 255, 0.015) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  mix-blend-mode: overlay;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.cursor-blink {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise {
+  animation: rise 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .cursor-blink {
+    animation: none;
+  }
+  .animate-rise {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
